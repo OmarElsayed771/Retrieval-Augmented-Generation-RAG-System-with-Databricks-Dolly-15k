@@ -1,0 +1,5 @@
+# .gitignore content
+.env
+__pycache__/
+*.pyc
+# Other OS/VS Code files
